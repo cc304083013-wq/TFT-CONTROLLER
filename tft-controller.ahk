@@ -75,7 +75,7 @@ WAIT  := 3      ; Default: 3
 
 ; Special edit
 ; If your squares are wrong, change the value of DEBUG to 1 and read the small explanation.
-DEBUG := 0
+DEBUG := 1
 ; To make it simple it's the percentage where the square is
 ; You will see a small window next to your mouse.
 ; First, go to each box and write down all the numbers in each box that will appear.
