@@ -28,8 +28,8 @@ OPTIONS_OR_LIST := 10
 
 ; Resolution of your screen
 ; Required. This makes it possible to automatically know the place of the boxes
-RESOLUTION_X := 1920    ; Default: 1920
-RESOLUTION_Y := 1080    ; Default: 1080
+RESOLUTION_X := 2560    ; Default: 1920
+RESOLUTION_Y := 1440    ; Default: 1080
 
 ; If your system has more than one joystick, increase this value to use a joystick
 ; I noticed when I'm in bluetooth that the value is 2 or else 1
@@ -75,7 +75,7 @@ WAIT  := 3      ; Default: 3
 
 ; Special edit
 ; If your squares are wrong, change the value of DEBUG to 1 and read the small explanation.
-DEBUG := 0
+DEBUG := 1
 ; To make it simple it's the percentage where the square is
 ; You will see a small window next to your mouse.
 ; First, go to each box and write down all the numbers in each box that will appear.
